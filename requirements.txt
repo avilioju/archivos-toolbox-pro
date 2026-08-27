@@ -1,0 +1,2 @@
+# Dependencia opcional para generar collages JPG
+Pillow>=10.0.0
